@@ -32,7 +32,7 @@ This tool solves it in seconds.
 ## 📦 How to Use
 
 1. Go to:
-   https://www.facebook.com/friends/sent
+   https://www.facebook.com/friends/requests
 
 2. Open DevTools:
    Press `F12` → Console tab
@@ -68,7 +68,6 @@ If this helped you, please star the repo.
 
 ## 📣 Follow
 
-Twitter: https://twitter.com/deywiimike  
 GitHub: https://github.com/MrMikeAde
 
 ---
